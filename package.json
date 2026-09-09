@@ -1,0 +1,21 @@
+{
+  "name": "typescript_tools",
+  "version": "1.0.0",
+  "description": "A reusable TypeScript library",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "11.18.0",
+      "onFail": "download"
+    }
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
