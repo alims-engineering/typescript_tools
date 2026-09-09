@@ -55,7 +55,7 @@ Add `typescript_tools` to your project's `package.json`:
 ```json
 {
   "dependencies": {
-    "ts_tools": "git+https://github.com/alims-engineering/typescript_tools.git"
+    "@alims-engineering/typescript_tools": "git+https://github.com/alims-engineering/typescript_tools.git"
   }
 }
 ```
