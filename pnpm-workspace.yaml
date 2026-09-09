@@ -1,4 +1,4 @@
 allowBuilds:
-  esbuild: ture
+  esbuild: true
 minimumReleaseAgeExclude:
   - '@alims-engineering/typescript_tools@1.0.0'
