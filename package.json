@@ -1,5 +1,5 @@
 {
-  "name": "typescript_tools",
+  "name": "@alims-engineering/typescript_tools",
   "version": "1.0.0",
   "description": "A reusable TypeScript library",
   "type": "module",
