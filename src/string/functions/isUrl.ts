@@ -5,3 +5,7 @@ export function isUrl(value: unknown): value is string {
         /^https?:\/\/\S+$/i.test(value)
     )
 }
+
+export function hello(): string {
+  return "Hello, TypeScript Tools!";
+}
