@@ -1,6 +1,8 @@
 
 
-export * from "@alims-engineering/typescript_tools/string/functions/isUrl";
+export * from "@alims-engineering/typescript_tools/validation/functions/isUrl";
+
+export * from "@alims-engineering/typescript_tools/validation/functions/isVideoFile"
 
 export * from "@alims-engineering/typescript_tools/conversion/functions/indexToColumnLetter";
 

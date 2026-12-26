@@ -42,7 +42,7 @@
 | **Returns**       | The formatted time string in `MM{separator}SS` or `H{separator}MM{separator}SS` format. |
 
 
-# string
+# validation
 
 ## functions
 
@@ -57,3 +57,15 @@
 | **Postcondition** |  1. The value is checked against the HTTP or HTTPS URL pattern.           |
 | **Exceptions**	|  None.			  |
 | **Returns**       |  `true` if the value is a string that matches the URL pattern; otherwise, `false`.           |
+
+### isVideoFile
+
+| Field             | Description |
+| :---------------- | :---------- |
+| **Header**        | isVideoFile(file: File): boolean            |
+| **Parameters**    | `file` — The File object to be checked.            |
+| **Description**   | Determines whether the given file is a video file by checking its MIME Type or file extension.            |
+| **Precondition**  | 1. The file parameter must be a valid File object.            |
+| **Postcondition** | None.            |
+| **Exceptions**	| None.			  |
+| **Returns**       | Returns true if the file is identified as a video file; Otherwise, returns false.           |
