@@ -41,6 +41,22 @@
 | **Exceptions**    | None. |
 | **Returns**       | The formatted time string in `MM{separator}SS` or `H{separator}MM{separator}SS` format. |
 
+# retrieval
+
+## functions
+
+### getFileFormat
+
+| Field             | Description |
+| :---------------- | :---------- |
+| **Header** | `getFileFormat(name: string, mimeType?: string): string` |
+| **Parameters** | `name` — The name of the file. <br> `mimeType` — The MIME Type of the file. Optional. |
+| **Description** | Retrieves the file format by extracting the file extension from its name. If no extension is available, it attempts to retrieve the format from the MIME Type. |
+| **Precondition** | 1. The `name` parameter must be a string. <br> 2. The `mimeType` parameter, if provided, must be a string. |
+| **Postcondition** | None. |
+| **Exceptions** | None. |
+| **Returns** | A string representing the extracted file format. Returns `"Unknown"` if the format cannot be determined. |
+
 
 # validation
 
