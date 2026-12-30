@@ -1,13 +1,13 @@
-export * from "@alims-engineering/typescript_tools/calculation/functions/greatestCommonDivisor"
+export * from "./calculation/functions/greatestCommonDivisor.js";
 
-export * from "@alims-engineering/typescript_tools/calculation/functions/simplifyRatio"
+export * from "./calculation/functions/simplifyRatio.js";
 
-export * from "@alims-engineering/typescript_tools/validation/functions/isUrl";
+export * from "./validation/functions/isUrl.js";
 
-export * from "@alims-engineering/typescript_tools/validation/functions/isVideoFile"
+export * from "./validation/functions/isVideoFile.js";
 
-export * from "@alims-engineering/typescript_tools/retrieval/functions/getFileFormat"
+export * from "./retrieval/functions/getFileFormat.js";
 
-export * from "@alims-engineering/typescript_tools/conversion/functions/indexToColumnLetter";
+export * from "./conversion/functions/indexToColumnLetter.js";
 
-export * from "@alims-engineering/typescript_tools/conversion/functions/secondsToFormattedTime";
+export * from "./conversion/functions/secondsToFormattedTime.js";
