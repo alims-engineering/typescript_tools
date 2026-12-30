@@ -1,4 +1,6 @@
+export * from "@alims-engineering/typescript_tools/calculation/functions/greatestCommonDivisor"
 
+export * from "@alims-engineering/typescript_tools/calculation/functions/simplifyRatio"
 
 export * from "@alims-engineering/typescript_tools/validation/functions/isUrl";
 
