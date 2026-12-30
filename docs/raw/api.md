@@ -12,6 +12,34 @@
 
 ------------------------------------------------------------------------
 
+# calculation
+
+## functions
+
+### greatestCommonDivisor
+
+| Field | Description |
+| :--- | :--- |
+| **Header** | `greatestCommonDivisor(...values: number[]): number` |
+| **Parameters** | `values` — Integer values used to calculate the greatest common divisor. |
+| **Description** | Calculate the greatest common divisor of the specified values. |
+| **Precondition** | 1. All values must be safe integers. |
+| **Postcondition** | None. |
+| **Exceptions** | None. |
+| **Returns** | The greatest common divisor of the specified values, or `0` if no values are provided or all values are zero. |
+
+### simplifyRatio
+
+| Field | Description |
+| :--- | :--- |
+| **Header** | `simplifyRatio(...values: number[]): number[]` |
+| **Parameters** | `values` — Integer values representing the ratio to be simplified. |
+| **Description** | Simplify the specified ratio by dividing each value by their greatest common divisor. |
+| **Precondition** | 1. At least two values must be provided.<br>2. All values must be safe integers.<br>3. At least one value must be non-zero. |
+| **Postcondition** | None. |
+| **Exceptions** | None. |
+| **Returns** | A new array containing the simplified ratio. |
+
 # conversion
 
 ## functions
