@@ -1,7 +1,5 @@
-import { 
-    greatestCommonDivisor 
-} from
-    "@alims-engineering/typescript_tools";
+import { greatestCommonDivisor } from
+    "./greatestCommonDivisor.js";
 
 export function simplifyRatio(
     ...values: number[]
