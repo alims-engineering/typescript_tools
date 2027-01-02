@@ -1,3 +1,5 @@
+export * from "./calculation/functions/clamp.js"
+
 export * from "./calculation/functions/greatestCommonDivisor.js";
 
 export * from "./calculation/functions/simplifyRatio.js";
